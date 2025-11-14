@@ -1,5 +1,5 @@
 # EasyVisaPolicy
-Visa Certification prediction and key tells
+Visa Certification prediction - XGBoost, gridsearchCV, DecisionTree, Gradient Boost
 
 
 In the US, companies continue to face intense competition for skilled talent, both domestically and internationally. Finding qualified people who fit the needs of fast-growing businesses has become a major challenge. To support this, the Immigration and Nationality Act (INA) allows employers to hire foreign workers temporarily or permanently, while also ensuring that the hiring process does not negatively affect wages or working conditions for US workers.
